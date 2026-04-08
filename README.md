@@ -148,7 +148,7 @@ Alexa がユーザーの発話をどう解釈するかを定義します。Alexa
 ### リポジトリをクローンして依存パッケージをインストールする
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/alexa-claude.git
+git clone https://github.com/yamk/alexa-claude.git
 cd alexa-claude/worker/alexa-claude-worker
 npm install
 ```
